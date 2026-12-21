@@ -1,4 +1,4 @@
-# Supermarket Simulator
+# Mon Petit Supermarché
 
 Jeu web de gestion de supermarché : on démarre avec un PC et une étagère, on achète des produits,
 on les met en rayon, on encaisse les clients et on agrandit le magasin.
